@@ -374,11 +374,13 @@ src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,
 
 ---
 
-# 🐍 Contribution Snake
+
+## 🐍 Contribution Snake
 
 <div align="center">
 
-![Animated Contribution Snake](https://raw.githubusercontent.com/jadyndadeutsche10101-a11y/jadyndadeutsche10101-a11y/output/github-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/jadyndadeutsche10101-a11y/jadyndadeutsche10101-a11y/output/github-snake-dark.svg)
 
 </div>
+
 
